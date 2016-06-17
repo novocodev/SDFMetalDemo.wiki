@@ -1,4 +1,4 @@
-When porting shaders from GLSL shader language to Metal shader language the GLSL mod() function is not the same a the Metal fmod function.
+When porting shaders from GLSL shader language to Metal shader language the GLSL mod() function is not the same a the Metal fmod() function.
 
 GLSL mod can be expanded to:
 
