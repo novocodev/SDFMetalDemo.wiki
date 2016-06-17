@@ -1,10 +1,10 @@
 When porting shaders from GLSL shader language to Metal shader language the GLSL mod() function is not the same a the Metal fmod() function.
 
-GLSL mod can be expanded to:
+GLSL mod() can be expanded to:
 
 `return x - y * floor(x/y)`
 
-Metal fmod can be expanded to:
+Metal fmod() can be expanded to:
 
 `x – y * trunc(x/y)`
 
